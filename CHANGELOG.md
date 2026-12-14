@@ -1,3 +1,14 @@
+## 0.11.0 (2026-12-14)
+
+### Feat
+
+- matrix polynomial from scalar polynomial (#194)
+
+### Perf
+
+- direct degree in from trusted data (#193)
+- transpose as a trusted data method (#191)
+
 ## 0.10.0 (2026-09-17)
 
 ### BREAKING CHANGE
