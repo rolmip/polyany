@@ -46,5 +46,6 @@ jobs:
         with:
           version: "latest-known"
           enable-cache: false
+      - uses: astral-sh/attest-action@feb3cb0c981e24ce823147a4d0027be06c8276d5
       - name: Publish
         run: uv publish --trusted-publishing always
