@@ -93,7 +93,7 @@ nav:
   - PolyAny: index.md
   - Installation: installation.md
   - Getting Started: getting_started.md
-  - API reference: api.md
+  - API Reference: api.md
 
 markdown_extensions:
   - attr_list
