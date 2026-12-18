@@ -60,6 +60,14 @@ theme:
 plugins:
   - search
   - macros
+  - social:
+      cards_layout_dir: docs/layout
+      cards_layout: card
+      cards_layout_options:
+        font_family: Lilex
+        color: "#ffffff"
+        background_color: "#341f97"
+
   - mkdocstrings:
       default_handler: python
       handlers:
